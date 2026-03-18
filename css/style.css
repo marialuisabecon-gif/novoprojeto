@@ -1,0 +1,194 @@
+*{
+    margin: 0px 10px;
+}
+
+.index {
+    margin: 0;
+    padding: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(../solar_fundo.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.texto-destaque {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+    text-align: right;
+    margin-top: 90px;
+    box-sizing: border-box;
+    border: 50 solid #0c0c0c;
+}
+
+.clique { 
+    color: rgb(123, 180, 255) !important;
+    border-radius: 30px !important;
+}
+
+.box-side {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    width: 16%;
+    height: 100hv;
+    position: absolute;
+    top: 76px;
+    left: 0px;
+    bottom: 0px;
+    justify-content: center;
+    padding: 0px 10px;
+}
+
+.box-bottom {
+    background-color: rgb(30, 132, 216);
+    position: absolute;
+    width: 20%;
+    padding: 20px;
+    left: 0px;
+    bottom: 0px;
+    border-radius: 30px 30px 0px 0px;
+    opacity: 0.9;
+}
+
+.btn {
+    color: black;
+    font-size: 15px;
+}
+
+h4 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: right;
+    margin-top: 20px;
+}
+
+h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: left;
+    margin-top: 20px ;
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: left;
+    margin-top: 200px ;
+ }
+
+h1 {
+    text-align: center;
+    color: rgb(61, 61, 61) !important;
+}
+
+.titulo-direita {
+    text-align: right;
+}
+
+nav {
+    background-color: #a0d9ff;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 0px;
+}
+
+.novacc {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: grey;
+    gap: 50px;
+}
+
+
+main {
+    padding: 10px 0px;
+}
+
+nav div {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    cursor: pointer;
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: none;
+    background-color: transparent;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+
+
+a {  /* LOGO PARA HOME */
+    margin: 0;
+    text-align: left;
+    font-size: 20pt;
+    text-decoration: none;
+    color: rgb(124, 124, 124);
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: inline-block;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.centro { 
+    width: 100%; 
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    background: #dcebff;
+    padding: 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.link {
+    color: blue;
+    font-size: 15pt;
+}
+
+.textcoment {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.box-clique {
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: space-around;
+}
+
+.box-clique-esq {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    nav div {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+}

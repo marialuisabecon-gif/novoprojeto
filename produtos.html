@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="shortcut icon" href="solar.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="Placas Solares de ótima qualidade. Reduza suas contas entrando em contato conosco! Whatsapp: 51980539939">
+    <meta name="keywords" content="Placas Solares, Energia Renovável, Luz, Sol">
+    <meta name="author" content="Techknos | Nova Solares">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Produtos</title>
+</head>
+<body>
+<nav>
+    <div class="logo">
+        <a href="index.html">Techknos | Nova solares</a>
+    </div>
+
+    <div>
+        <button onclick="window.location.href='produtos.html'">Nossos Produtos</button>
+
+        <button onclick="window.location.href='clique.html'">Nova Solares</button>
+
+        <button onclick="window.location.href='feedback.html'">FeedBack</button>
+
+        <button onclick="window.location.href='login.html'">Login</button>
+
+        <button onclick="window.location.href='carrinho.html'">🛒</button>
+    </div>
+</nav>
+
+    <main>
+        
+        <h1>Produtos variados feitos para você!</h1>
+
+
+
+
+
+<!-- produtos -->
+
+
+
+
+<div class="card" style="width: 18rem;">
+  <img src="solar2.jpg" class="card-img-top" alt="Painel solar para residências" class="img-card">
+  <div class="card-body">
+    <h5 class="card-title">Residencial</h5>
+    <p class="card-text">
+        Painel Solar 595W Znshine Mono- Revestimento em Grafeno <br>
+        De <strong>R$654,00</strong> <br>
+        POR <strong>R$523,20</strong> <br> <i>NA PRIMEIRA COMPRA!</i>
+    </p>
+    <a href="https://wa.me/51980539939" class="btn btn-primary">Solicitar orçamento!</a>
+  </div>
+</div>
+
+<br>
+
+
+<!-- produto 2 -->
+
+
+<div class="card" style="width: 18rem;">
+  <img src="solar3.jpg" class="card-img-top" alt="Painel solar para residências" class="img-card">
+  <div class="card-body">
+    <h5 class="card-title">Móvel</h5>
+    <p class="card-text">
+        Painel Solar 700W RENEPV-Bifacial <br>
+        De <strong>R$659,99</strong> <br>
+        POR <strong>R$527,99</strong> <br> <i>NA PRIMEIRA COMPRA!</i>
+    </p>
+    <a href="https://wa.me/51980539939" class="btn btn-primary">Solicitar orçamento!</a>
+  </div>
+</div>
+
+<!-- CONTINUAR A PARTIR DAQUI............. -->
+ 
+<br>
+
+ <img src="solar3.jpg" alt="solar3" id = "solar3">
+<br>
+
+<h2>DE R$659,99</h2>
+<h3>POR R$527,99 NA PRIMEIRA COMPRA!</h3>
+
+<label for="solar3">Painel Solar 700W RENEPV-Bifacial</label>
+
+<br>
+
+<button onclick="window.location.href='compra.html'">Comprar agora</button>
+
+<br>
+<br>
+
+<button onclick="window.location.href='carrinho.html'">Adicionar ao Carrinho</button>
+
+<br>
+
+
+
+<!-- produto 3 -->
+
+
+
+
+<img src="solar4.webp" alt="solar4" id = "solar4">
+
+<br>
+
+<h2>DE R$479,99</h2>
+<h3>POR R$383.99 NA PRIMEIRA COMPRA!</h3>
+
+<label for="solar4"> Painel Solar 300W Canadian (CS3U-300P)</label>
+
+<br>
+
+<button onclick="window.location.href='compra.html'">Comprar agora</button>
+
+<br>
+<br>
+
+<button onclick="window.location.href='carrinho.html'">Adicionar ao Carrinho</button>
+
+    </main>
+
+   
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script>
+document.getElementById("carrinho").addEventListener("submit", function(event) {
+
+    let login = document.getElementById("Login").checked;
+
+    if (nome === "" || email === "" || tel === "" || !checkbox) {
+        alert("Por favor, preencha os campos e aceite os termos.");
+
+        if(confirm("Iniciar Sessão?")) {
+            window.location.href="sessao.html";
+        }
+
+        event.preventDefault();
+    }
+
+});
+
+</script>
+
+ <script src="js/script.js"></script>
+
+</body>
+</html>
